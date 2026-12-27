@@ -32,8 +32,8 @@ import { pathToFileURL } from 'node:url';
 const PAIRS = ['EUR-USD', 'GBP-USD', 'AUD-USD', 'USD-CAD', 'USD-CHF']; // all .KRAKEN
 const MAX_PAIR_FRAC = 0.035;    // target cap per pair: 3.5% of equity
 const MAX_GROSS_FRAC = 0.16;    // hard gross cap across all pairs
-const TRANCHE_FRAC = 0.012;     // max one order: 1.2% of equity (venue cap 25%)
-const DEADBAND_FRAC = 0.005;    // ignore target gaps under 0.5% of equity
+const TRANCHE_FRAC = 0.008;     // max one order: 0.8% of equity (venue cap 25%)
+const DEADBAND_FRAC = 0.0035;   // ignore target gaps under 0.35% of equity
 const MAX_SPREAD_FRAC = 0.0006; // do not add exposure through a >6bp spread
 const DRAWDOWN_STOP = 0.025;    // flatten + cool down after -2.5% from peak
 const COOLDOWN_MS = 12 * 3600_000;

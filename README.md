@@ -22,7 +22,7 @@ nudges them toward a slow momentum target, a tranche at a time.
 Risk rules baked into `node/bot.mjs`:
 
 - Per-pair target cap 3.5% of equity, gross cap 16%, one order at most
-  1.2% of equity (the venue allows 25%). Margin is 5–10% of position
+  0.8% of equity (the venue allows 25%). Margin is 5–10% of position
   value, so exposure stays orders of magnitude away from liquidation.
 - Signal: trailing 24h return plus a 6h/24h EMA gap from Kraken hourly
   closes, tanh-squashed, halved when price is stretched more than 2.2

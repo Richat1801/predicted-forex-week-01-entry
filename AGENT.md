@@ -13,7 +13,7 @@
   `mf1.<commit8>.<n>`; the counter persists in the state file and is
   floored at epoch seconds so restarts never reuse an id.
 - Strategy: MPPM(gamma=10) rewards steadiness, so positions are tiny
-  (3.5% of equity per pair, 16% gross, 1.2% per order), momentum-led
+  (3.5% of equity per pair, 16% gross, 0.8% per order), momentum-led
   with a stretch guard, spread-gated adds, a 2.5% drawdown flatten +
   12h cooldown, flat over the New Year weekend gap and into the
   2027-01-04T22:00:00Z lock. Refused orders (rollover pause, closed
